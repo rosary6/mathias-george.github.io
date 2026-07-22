@@ -492,6 +492,23 @@ ul { list-style: none; }
   border-radius: 20px;
   font-weight: 500;
 }
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 0.35rem 0.9rem;
+  border-radius: 6px;
+  transition: all var(--transition);
+}
+.project-link:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
 
 /* ─── Certifications ───────────────────────────────────────────────────── */
 .certs-grid {
